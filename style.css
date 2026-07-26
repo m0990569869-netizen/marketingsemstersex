@@ -1,0 +1,171 @@
+/* ==========================================
+   تنسيقات عامة للصفحة
+   ========================================== */
+body {
+    background-color: #f4f7f6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+/* خلفية الشعار الشفافة وسط الصفحة (Watermark) */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('sudan_university_logo.png.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 450px;
+    opacity: 0.08;
+    z-index: -1;
+}
+
+/* ==========================================
+   تنسيق الهيدر (الشعار الأيمن والأيسر بطول النصوص)
+   ========================================== */
+.header-container {
+    position: relative;
+    padding: 10px 0;
+    margin-bottom: 25px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+/* الشعار على اليمين */
+.header-container::before {
+    content: "";
+    position: absolute;
+    right: 2%; /* مسافة الشعار من الحافة اليمنى */
+    top: 0;
+    width: 170px; /* تم زيادة العرض ليتناسب مع الارتفاع */
+    height: 100%; /* ليمتد من أعلى الهيدر إلى أسفله كاملاً */
+    background-image: url('sudan_university_logo.png.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    opacity: 0.95;
+}
+
+/* الشعار على اليسار */
+.header-container::after {
+    content: "";
+    position: absolute;
+    left: 2%; /* مسافة الشعار من الحافة اليسرى */
+    top: 0;
+    width: 170px; /* تم زيادة العرض ليتناسب مع الارتفاع */
+    height: 100%; /* ليمتد من أعلى الهيدر إلى أسفله كاملاً */
+    background-image: url('sudan_university_logo.png.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    opacity: 0.95;
+}
+
+.header-container h2 {
+    color: #004d40;
+    margin-bottom: 5px;
+    font-size: 22px;
+}
+
+.header-container h3 {
+    color: #00695c;
+    margin: 5px 0;
+    font-weight: 600;
+}
+
+.coordinator-info {
+    font-size: 18px;
+    color: #37474f;
+    font-weight: bold;
+    margin-top: 15px;
+    background-color: #e0f2f1;
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 20px;
+}
+
+/* ==========================================
+   تنسيق الجدول
+   ========================================== */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    margin: 20px auto;
+    width: 85%;
+    max-width: 1000px;
+    background-color: #ffffff;
+    border-collapse: collapse;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    border-radius: 10px;
+    overflow: hidden;
+    border: none;
+}
+
+th {
+    background-color: #004d40;
+    color: #ffffff;
+    padding: 14px 10px;
+    font-size: 17px;
+}
+
+td {
+    padding: 12px 10px;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 16px;
+}
+
+tr:hover {
+    background-color: #f1f8e9;
+    transition: background-color 0.2s ease;
+}
+
+/* ==========================================
+   تنسيق الفوتر وزر الواتساب
+   ========================================== */
+.footer-container {
+    text-align: center;
+    margin: 30px 0 15px 0;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #25d366;
+    color: white;
+    padding: 12px 30px;
+    font-size: 17px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+    transition: all 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1ebe5d;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(37, 211, 102, 0.4);
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #78909c;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .header-container::before, .header-container::after {
+        display: none;
+    }
+}

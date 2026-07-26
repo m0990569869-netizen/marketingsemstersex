@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>(s6) طلاب تسويق</title>
+    <!-- ربط ملف الـ CSS الخارجي -->
+    <link rel="stylesheet" href="style.css">
+<style>
+        body {
+            background-color: #eef2f5;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* حاوية الجزء العلوي */
+        .header-container {
+            position: relative;
+            padding: 10px 0;
+            margin-bottom: 20px;
+        }
+
+        /* الشعار على اليمين */
+        .header-container::before {
+            content: "";
+            position: absolute;
+            right: 5%; /* مسافة الشعار من جهة اليمين */
+            top: 0;
+            width: 140px; /* عرض الشعار */
+            height: 100%; /* امتداد الشعار بارتفاع الهيدر */
+            background-image: url(sudan_university_logo.png.jpg);/* اسم صورة الشعار عندك */
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.99; /* درجة الشفافية (تقدر تزيدها أو تنقصها) */
+        }
+
+        /* الشعار على اليسار */
+        .header-container::after {
+            content: "";
+            position: absolute;
+            left: 5%; /* مسافة الشعار من جهة اليسار */
+            top: 0;
+            width: 140px; /* عرض الشعار */
+            height: 100%; /* امتداد الشعار بارتفاع الهيدر */
+            background-image: url(sudan_university_logo.png.jpg); /* اسم صورة الشعار عندك */
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.99; /* درجة الشفافية */
+}
+
+        /* إضافة خلفية الشعار الشفافة */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* تأكد من وضع صورة الشعار في نفس مجلد الملف بهذا الاسم */
+            background-image: url(sudan_university_logo.png.jpg); 
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: 450px; /* حجم الشعار */
+            opacity: 0.10; /* درجة الشفافية (يمكنك تعديلها بين 0.05 و 0.20) */
+            z-index: 1-; /* لجعل الشعار خلف الكلمات والجدول */
+        }
+
+        }
+
+        /* تنسيقات إضافية لجعل الصفحة والجدول بظهران بشكل أرتب */
+        table {
+            margin: 20px auto;
+            background-color: rgba(255, 255, 255, 0.85); /* خلفية بيضاء خفيفة للجدول لتسهيل القراءة */
+            border-collapse: collapse;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th {
+            background-color: #004d40;
+            color: white;
+        }
+
+        th, td {
+            text-align: center;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="header-container">
+    <h2>بسم الله الرحمن الرحيم</h2>
+    <h3>جامعة السودان للعلوم والتكنلوجيا</h3>
+    <h3>كلية الدراسات التجارية - قسم التسويق</h3>
+    <p class="coordinator-info">طلاب قسم التسويق السنة الثالثة السمستر السادس | المنسق: محمد خالد التوم عمر</p>
+</div>
+
+<div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>الاسم</th>
+                <th>الرقم الجامعي</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td>أبرار مجاهد احمد عثمان</td><td>202011282198</td></tr>
+            <tr><td>2</td><td>ابتهال عمر مبارك الحسن</td><td>20211108033673</td></tr>
+            <tr><td>3</td><td>ابي عبد الجبار حسب الرسول محمد</td><td>202211412589</td></tr>
+            <tr><td>4</td><td>احمد بكري اسماعيل النصري</td><td>202222003271</td></tr>
+            <tr><td>5</td><td>ازدهار منصور عمر بخيت</td><td>202211549686</td></tr>
+            <tr><td>6</td><td>اسراء ياسر عثمان حسن</td><td>202211444753</td></tr>
+            <tr><td>7</td><td>اكرام اسماعيل حمد احمد</td><td>20211159705673</td></tr>
+            <tr><td>8</td><td>امتنان احمد محمد اسماعيل</td><td>202221052008</td></tr>
+            <tr><td>9</td><td>ایمان عاطف احمد محمد</td><td>202211184439</td></tr>
+            <tr><td>10</td><td>إيمان عثمان البخاري نصر الدين</td><td>202111553693</td></tr>
+            <tr><td>11</td><td>ايناس حيدر الخير فضل المولى</td><td>202211326732</td></tr>
+            <tr><td>12</td><td>رؤى الشيخ محمد احمد</td><td>202211512995</td></tr>
+            <tr><td>13</td><td>روعه عوض البله</td><td>20221131950</td></tr>
+            <tr><td>14</td><td>ريان عصام على الشيخ</td><td>202211412589</td></tr>
+            <tr><td>15</td><td>سعاد مولود مختار محمد</td><td>202221045823</td></tr>
+            <tr><td>16</td><td>عائده حمد الله محمد ادريس</td><td>202211621948</td></tr>
+            <tr><td>17</td><td>عائشه حامد إبراهيم محمد</td><td>202211016142</td></tr>
+            <tr><td>18</td><td>عبد المنعم عبد الرحمن محمد عبد المنعم</td><td>202211336954</td></tr>
+            <tr><td>19</td><td>فتح الرحمن محمد الامين</td><td>202111371825</td></tr>
+            <tr><td>20</td><td>لينا حاتم محمد الحسن محمد عثمان</td><td>202211602521</td></tr>
+            <tr><td>21</td><td>ماهر مدثر عبد المنعم الصافي</td><td>202211055158</td></tr>
+            <tr><td>22</td><td>مجتبى كمال مامون محمد الامين</td><td>202211228629</td></tr>
+            <tr><td>23</td><td>محمد خالد التوم عمر</td><td>202211184642</td></tr>
+            <tr><td>24</td><td>محمد عبد الله كباشي أحمد</td><td>202211009333</td></tr>
+            <tr><td>25</td><td>محمد فتح الرحمن محمد الامين</td><td>202111332027</td></tr>
+            <tr><td>26</td><td>محمد مدثر عبد المنعم الصافي</td><td>202211283176</td></tr>
+            <tr><td>27</td><td>مرام عمر حسن احمد</td><td>202211467458</td></tr>
+            <tr><td>28</td><td>مصطفى حسن حماد ابراهيم</td><td>202211026922</td></tr>
+            <tr><td>29</td><td>مصطفي غاندي مصطفي محمد</td><td>202211364587</td></tr>
+            <tr><td>30</td><td>ملاذ الأمين محمد سالم</td><td>202211407517</td></tr>
+            <tr><td>31</td><td>مؤمن عصمت محمد خليل</td><td>202111254631</td></tr>
+            <tr><td>32</td><td>مودة نصر الدين ادم عبد الله</td><td>202211416737</td></tr>
+            <tr><td>33</td><td>ميسر مهيد عبد الرحمن محمد احمد</td><td>202221045497</td></tr>
+            <tr><td>34</td><td>نجم الدين عبدالرحمن أحمد الصديق</td><td>202111268480</td></tr>
+            <tr><td>35</td><td>نور عوض الكريم الأمين على</td><td>202211477724</td></tr>
+            <tr><td>36</td><td>هيفاء الطيب على احمد</td><td>202211112835</td></tr>
+            <tr><td>37</td><td>وهيبة ادم مصطفى</td><td>202111347348</td></tr>
+            <tr><td>38</td><td>وفاق كباشي ناصر هجاني</td><td>202211586559</td></tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="footer-container">
+    <a href="https://wa.me/249968125892" class="whatsapp-btn" target="_blank">💬 تواصل مع المنسق عبر الواتساب</a>
+</div>
+
+<footer>
+    <p>جميع الحقوق محفوظة © 2026</p>
+</footer>
+
+</body>
+</html>
